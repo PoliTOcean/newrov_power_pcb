@@ -33,6 +33,12 @@ outputs:
     type: pdf_sch_print
     dir: outputs/pdf
 
+  - name: ibom
+    type: ibom
+    dir: docs
+    options:
+      output: "index.%x"
+
   - name: gerbers
     type: gerber
     dir: outputs/gerbers
