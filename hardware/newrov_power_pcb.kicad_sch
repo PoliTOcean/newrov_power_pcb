@@ -5,13 +5,7 @@
 	(uuid "e54810ef-11cd-4779-be21-4b26dd5b78f2")
 	(paper "A3")
 	(title_block
-		(title "Power PCB - Nuovo ROV MATE 2027")
 		(date "2026-11-27")
-		(rev "P1")
-		(company "PolitOcean - Politecnico di Torino")
-		(comment 1 "48 V MATE -> 12 V (2x QSDW050A0B41-PHZ in parallelo) + 5 V (COSEL CHS60)")
-		(comment 2 "Proposta derivata da PowerPCB_NuovoRov - originale non modificato")
-		(comment 3 "Stato: schematico in revisione, CS da rifare")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -6980,7 +6974,7 @@
 			(uuid "a419b467-626a-41b1-b766-cc0cfd97f907")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C15")
 					(unit 1)
@@ -7058,7 +7052,7 @@
 			(uuid "788eeac2-12de-4f70-8c63-6af177242531")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG08")
 					(unit 1)
@@ -7161,7 +7155,7 @@
 			(uuid "6dbaaa1e-b354-4aac-b38b-af77ae081bbf")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R41")
 					(unit 1)
@@ -7240,7 +7234,7 @@
 			(uuid "b2266f59-3ab4-4f61-925a-c99b28da19e7")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR001")
 					(unit 1)
@@ -7354,7 +7348,7 @@
 			(uuid "47e01f10-421d-428e-b827-1588216e65a8")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "D1")
 					(unit 1)
@@ -7459,7 +7453,7 @@
 			(uuid "c15e40bc-b6c9-4e92-91f0-d22eccb4c6e3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP1")
 					(unit 1)
@@ -7563,7 +7557,7 @@
 			(uuid "a4d67d56-69b4-4878-930f-fdb3380841aa")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "J2")
 					(unit 1)
@@ -7666,7 +7660,7 @@
 			(uuid "330f3620-3098-44f0-b1db-3b0bebf87134")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C16")
 					(unit 1)
@@ -7745,7 +7739,7 @@
 			(uuid "a05ed85a-da83-4402-b689-b8cb93753ef3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR033")
 					(unit 1)
@@ -7824,7 +7818,7 @@
 			(uuid "92617645-c6d3-4d08-84d2-16b3ef11de2d")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR002")
 					(unit 1)
@@ -7927,7 +7921,7 @@
 			(uuid "edcff891-f668-4c11-9d74-5112f82df62f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R6")
 					(unit 1)
@@ -8030,7 +8024,7 @@
 			(uuid "96142f8c-a1a4-4354-bff8-c64aa6419a59")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R8")
 					(unit 1)
@@ -8108,7 +8102,7 @@
 			(uuid "5d5d0a5b-41fe-4adb-bbac-247b5cbab81a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR003")
 					(unit 1)
@@ -8251,7 +8245,7 @@
 			(uuid "7a857e6b-c7ce-48a3-9869-d78cf0defef1")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "PS1")
 					(unit 1)
@@ -8366,7 +8360,7 @@
 			(uuid "98e6f870-8aac-430f-b858-48c1e1054354")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "D4")
 					(unit 1)
@@ -8471,7 +8465,7 @@
 			(uuid "82cae9b4-07b8-41bd-a718-ab6df9d72831")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP4")
 					(unit 1)
@@ -8549,7 +8543,7 @@
 			(uuid "5f17026a-5d39-4eca-a509-f9152ae81eba")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR005")
 					(unit 1)
@@ -8652,7 +8646,7 @@
 			(uuid "a4e77160-54be-4274-8f30-feaa52688ed9")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R38")
 					(unit 1)
@@ -8730,7 +8724,7 @@
 			(uuid "79cc3607-241f-496d-b091-c4c29f5177ce")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0900")
 					(unit 1)
@@ -8808,7 +8802,7 @@
 			(uuid "7dc06f34-c033-4e51-9ff8-11164a3cd8ca")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR040")
 					(unit 1)
@@ -8886,7 +8880,7 @@
 			(uuid "e6c04f0f-1b98-4e6b-b226-effb9fbf9153")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR006")
 					(unit 1)
@@ -8965,7 +8959,7 @@
 			(uuid "3882a2b9-57de-4d80-b463-b0353f61742e")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR007")
 					(unit 1)
@@ -9080,7 +9074,7 @@
 			(uuid "45755070-4a85-4b43-ab8e-966ee9e6a95c")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "D5")
 					(unit 1)
@@ -9159,7 +9153,7 @@
 			(uuid "085d9df7-fb08-4605-8e1b-e3e8ce5629f9")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR008")
 					(unit 1)
@@ -9235,7 +9229,7 @@
 			)
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "H4")
 					(unit 1)
@@ -9313,7 +9307,7 @@
 			(uuid "5298b63c-4250-44f7-aa6c-009da1bd3eb5")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR009")
 					(unit 1)
@@ -9391,7 +9385,7 @@
 			(uuid "8872d1e5-c67d-4277-8227-1e1b31b6128d")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0954")
 					(unit 1)
@@ -9470,7 +9464,7 @@
 			(uuid "d6dd58e5-d464-4ea6-aa1f-03ab1a27887f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR011")
 					(unit 1)
@@ -9573,7 +9567,7 @@
 			(uuid "15081cbb-5fc4-4728-9781-a369ba845d06")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R7")
 					(unit 1)
@@ -9677,7 +9671,7 @@
 			(uuid "e2176029-7463-4045-9fe5-545472ece643")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R40")
 					(unit 1)
@@ -9782,7 +9776,7 @@
 			(uuid "ac81fb02-efba-4d08-a845-f526808f4e43")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP6")
 					(unit 1)
@@ -9886,7 +9880,7 @@
 			(uuid "9470d799-fedc-45a4-b05b-b21f22a20393")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "J4")
 					(unit 1)
@@ -9964,7 +9958,7 @@
 			(uuid "9ae8e038-2f4e-4bad-ac75-ddf6608b1d2a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0920")
 					(unit 1)
@@ -10042,7 +10036,7 @@
 			(uuid "cb12f5d4-be27-4cad-956f-1d042821c618")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR012")
 					(unit 1)
@@ -10145,7 +10139,7 @@
 			(uuid "0f599769-3deb-43f5-8946-5c67fd70606f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R4")
 					(unit 1)
@@ -10266,7 +10260,7 @@
 			(uuid "be061b5f-2952-4b13-93bb-eaaed1b97722")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "U1")
 					(unit 1)
@@ -10344,7 +10338,7 @@
 			(uuid "bdfe6a8d-7a85-44cf-b227-14ee3e2e33c0")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG01")
 					(unit 1)
@@ -10449,7 +10443,7 @@
 			(uuid "74aff215-e3a6-413c-8bbf-a192d17aa77e")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP3")
 					(unit 1)
@@ -10528,7 +10522,7 @@
 			(uuid "6b405523-394e-4836-ac4b-9366443ae5a2")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR039")
 					(unit 1)
@@ -10606,7 +10600,7 @@
 			(uuid "eba36298-a5b3-4943-a612-73455e59f70a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0955")
 					(unit 1)
@@ -10684,7 +10678,7 @@
 			(uuid "f4d1cb0b-d5a6-407c-9b78-9e536c8163de")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0951")
 					(unit 1)
@@ -10760,7 +10754,7 @@
 			)
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "H2")
 					(unit 1)
@@ -10863,7 +10857,7 @@
 			(uuid "d46c54a5-f6d4-45eb-ac31-2e56626a74ca")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R15")
 					(unit 1)
@@ -10967,7 +10961,7 @@
 			(uuid "fa6e8b25-a7bb-49a5-86f1-4a1b550702ec")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "J3")
 					(unit 1)
@@ -11070,7 +11064,7 @@
 			(uuid "9b0edeba-7aab-4d8a-8143-553c5e0696d3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R5")
 					(unit 1)
@@ -11148,7 +11142,7 @@
 			(uuid "58be70e7-0368-4a22-b088-2a1c99f5c70b")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR014")
 					(unit 1)
@@ -11263,7 +11257,7 @@
 			(uuid "4c34bb68-47a4-4da3-97f3-26b5ccfed77c")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "D3")
 					(unit 1)
@@ -11365,7 +11359,7 @@
 			(uuid "3ae6eaf5-4e58-4f16-a2a8-572d817020ba")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "F1")
 					(unit 1)
@@ -11443,7 +11437,7 @@
 			(uuid "2d931c49-5d23-48f5-bc30-29e6ef735dec")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0911")
 					(unit 1)
@@ -11521,7 +11515,7 @@
 			(uuid "b1e8a5c3-b9d1-4aa8-9128-7239ee033304")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR015")
 					(unit 1)
@@ -11600,7 +11594,7 @@
 			(uuid "bc18fe56-6223-4f4f-9446-22237fc63733")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR016")
 					(unit 1)
@@ -11678,7 +11672,7 @@
 			(uuid "fe61bcf2-929c-4fac-8c0d-4668f94478fb")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR017")
 					(unit 1)
@@ -11755,7 +11749,7 @@
 			(uuid "11d3c5ac-995b-43be-b890-af54b59c83f1")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR018")
 					(unit 1)
@@ -11833,7 +11827,7 @@
 			(uuid "497b191e-394c-40da-81ed-6f336eac9fe9")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0952")
 					(unit 1)
@@ -11936,7 +11930,7 @@
 			(uuid "8eba8c78-b705-4bcb-b56a-75202a1f146f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R43")
 					(unit 1)
@@ -12039,7 +12033,7 @@
 			(uuid "421a5204-edc2-42e6-9701-5d6054c3fa78")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R9")
 					(unit 1)
@@ -12118,7 +12112,7 @@
 			(uuid "2fea95e8-bc2b-47de-acd2-899ff5666f0a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR019")
 					(unit 1)
@@ -12197,7 +12191,7 @@
 			(uuid "51510a08-0cb4-4349-99e5-3db7e03c0294")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR020")
 					(unit 1)
@@ -12300,7 +12294,7 @@
 			(uuid "0a2c71a1-0323-425e-a363-a991daf1f0de")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C12")
 					(unit 1)
@@ -12403,7 +12397,7 @@
 			(uuid "926128e1-7e54-406f-a3ae-80688adca993")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C23")
 					(unit 1)
@@ -12514,7 +12508,7 @@
 			(uuid "b37d6449-023b-4a64-b0c0-4fec8f30f905")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "Q1")
 					(unit 1)
@@ -12617,7 +12611,7 @@
 			(uuid "cc652c61-7dab-42f8-9fc1-f49b6593f416")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C6")
 					(unit 1)
@@ -12696,7 +12690,7 @@
 			(uuid "49ef1ef6-9958-40d4-b0eb-9ddbf9c95d65")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR021")
 					(unit 1)
@@ -12799,7 +12793,7 @@
 			(uuid "9eb2d55f-710c-4d2a-a8ee-e98daca46e62")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C7")
 					(unit 1)
@@ -12877,7 +12871,7 @@
 			(uuid "88d403a0-69be-4a4d-8437-a5a7d49f7e12")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG02")
 					(unit 1)
@@ -12986,7 +12980,7 @@
 			(uuid "fa9d9630-1c06-4e19-9b74-1d224d36a17f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "J5")
 					(unit 1)
@@ -13097,7 +13091,7 @@
 			(uuid "b4e9adb4-57c9-4883-b784-e8e3d6bc44b5")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "Q2")
 					(unit 1)
@@ -13200,7 +13194,7 @@
 			(uuid "f466fdfe-dfff-4378-abd5-4bc0f8872775")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C8")
 					(unit 1)
@@ -13304,7 +13298,7 @@
 			(uuid "e3b2eeb3-c704-4e4b-aac0-4bfb956ad56f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C10")
 					(unit 1)
@@ -13383,7 +13377,7 @@
 			(uuid "cfbe80f1-b3b9-4c0f-bc70-824fb21573f1")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR041")
 					(unit 1)
@@ -13461,7 +13455,7 @@
 			(uuid "96b78b00-1d8a-4c98-a4b7-490f0a70d9fb")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR022")
 					(unit 1)
@@ -13564,7 +13558,7 @@
 			(uuid "0db9a7be-68db-4443-b715-407ad8297fbc")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R3")
 					(unit 1)
@@ -13665,7 +13659,7 @@
 			(uuid "1c91e85b-031c-4c93-9e0f-004ba7b05099")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "F3")
 					(unit 1)
@@ -13771,7 +13765,7 @@
 			(uuid "f759d193-5d18-4931-88ac-1deb123fc0d3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "RV1")
 					(unit 1)
@@ -13849,7 +13843,7 @@
 			(uuid "30c02e31-5253-47ff-9aac-35681d691847")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR049")
 					(unit 1)
@@ -13952,7 +13946,7 @@
 			(uuid "eecc22f8-0702-4213-a115-27f622ca1e54")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C17")
 					(unit 1)
@@ -14055,7 +14049,7 @@
 			(uuid "4abc557a-3544-409e-9cf8-3c980d7fdbf3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C19")
 					(unit 1)
@@ -14131,7 +14125,7 @@
 			)
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "H1")
 					(unit 1)
@@ -14234,7 +14228,7 @@
 			(uuid "415e7bb4-c7ab-4888-8856-f2aa0cef3a13")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R39")
 					(unit 1)
@@ -14311,7 +14305,7 @@
 			(uuid "c9dc1766-6af6-49b2-bf5a-1f1086426da0")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR044")
 					(unit 1)
@@ -14415,7 +14409,7 @@
 			(uuid "0e1c9a73-643e-4aa1-9fe1-bd9b4929a6d0")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R42")
 					(unit 1)
@@ -14492,7 +14486,7 @@
 			(uuid "1f61ba78-ff28-4535-b536-92590bda2516")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR043")
 					(unit 1)
@@ -14571,7 +14565,7 @@
 			(uuid "ac9a9941-511c-4d2c-a64d-6ee25d6a31b3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR023")
 					(unit 1)
@@ -14675,7 +14669,7 @@
 			(uuid "1cb32d8d-bcee-473f-833b-835685673d18")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "R11")
 					(unit 1)
@@ -14754,7 +14748,7 @@
 			(uuid "188d5a30-233c-46d4-af22-571675c1476f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR024")
 					(unit 1)
@@ -14857,7 +14851,7 @@
 			(uuid "6d64162a-7cfb-4c39-a6d8-96f8d7799f8b")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C21")
 					(unit 1)
@@ -14934,7 +14928,7 @@
 			(uuid "29c6c95f-b60d-4d19-984b-34a5a8918cec")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR025")
 					(unit 1)
@@ -15012,7 +15006,7 @@
 			(uuid "2ab60d11-51a2-4504-b4dd-c845235363a7")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG07")
 					(unit 1)
@@ -15090,7 +15084,7 @@
 			(uuid "3d8c0482-841d-4d88-ae8e-485514385c61")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG05")
 					(unit 1)
@@ -15168,7 +15162,7 @@
 			(uuid "90583576-a8d2-4a2f-86b4-0e5a7f837848")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG03")
 					(unit 1)
@@ -15246,7 +15240,7 @@
 			(uuid "1ba99714-afe1-4c29-929c-af92c0d40662")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG06")
 					(unit 1)
@@ -15352,7 +15346,7 @@
 			(uuid "e4a75158-1f9d-43e5-b19c-c365ebcdad8a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "PS4")
 					(unit 1)
@@ -15456,7 +15450,7 @@
 			(uuid "5d1428cc-c0a3-47c9-9f16-1d7b59707ea5")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "J1")
 					(unit 1)
@@ -15534,7 +15528,7 @@
 			(uuid "1cfee83b-8f38-403c-92b7-d85927b05ff7")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG09")
 					(unit 1)
@@ -15637,7 +15631,7 @@
 			(uuid "f2307e5a-d516-42be-a83f-a6c34996b086")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C20")
 					(unit 1)
@@ -15716,7 +15710,7 @@
 			(uuid "10819be6-adda-4f13-b62f-d90d4046bbea")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR026")
 					(unit 1)
@@ -15793,7 +15787,7 @@
 			(uuid "ea593a34-2f67-4560-98b5-305259fc3c80")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR027")
 					(unit 1)
@@ -15871,7 +15865,7 @@
 			(uuid "f15eb981-9a3f-4959-8205-aa7c8d7e783c")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR042")
 					(unit 1)
@@ -15974,7 +15968,7 @@
 			(uuid "a9cc2bee-2266-4325-b73e-33362a83ac03")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C11")
 					(unit 1)
@@ -16052,7 +16046,7 @@
 			(uuid "56ca0a4a-f774-4113-8bb5-32255db79a1e")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0956")
 					(unit 1)
@@ -16131,7 +16125,7 @@
 			(uuid "676f8623-029b-48ae-bca9-0ea6a7d0d99b")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#FLG04")
 					(unit 1)
@@ -16210,7 +16204,7 @@
 			(uuid "cdcc3341-fe71-413f-9fa9-c0cb6540cbc9")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR028")
 					(unit 1)
@@ -16312,7 +16306,7 @@
 			(uuid "7fe7eeb8-bad8-415c-9ee6-109b16f265b3")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "F2")
 					(unit 1)
@@ -16391,7 +16385,7 @@
 			(uuid "a7528361-f069-4512-a284-2db8e6830c9b")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR029")
 					(unit 1)
@@ -16468,7 +16462,7 @@
 			(uuid "0d635dfa-d947-4ffd-b228-cd2df024cca2")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR030")
 					(unit 1)
@@ -16547,7 +16541,7 @@
 			(uuid "530c96e8-8e1f-439d-ab89-afd92b3025aa")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR034")
 					(unit 1)
@@ -16626,7 +16620,7 @@
 			(uuid "534a14cb-f5d4-4f0b-a54a-9ba73087927f")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR038")
 					(unit 1)
@@ -16729,7 +16723,7 @@
 			(uuid "3d259a6c-e3a0-45ac-957e-d7c89ed77868")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C14")
 					(unit 1)
@@ -16807,7 +16801,7 @@
 			(uuid "9f4f68bf-920a-48ec-8c9b-22d6ee6c704e")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR031")
 					(unit 1)
@@ -16950,7 +16944,7 @@
 			(uuid "b164099a-be42-4428-82b1-c5cf854dabc7")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "PS2")
 					(unit 1)
@@ -17026,7 +17020,7 @@
 			)
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "H3")
 					(unit 1)
@@ -17104,7 +17098,7 @@
 			(uuid "c2e05b26-9750-46c6-9e83-924ee8c4803a")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0906")
 					(unit 1)
@@ -17182,7 +17176,7 @@
 			(uuid "d6bbeaa2-5a36-4a3a-b6b7-7dd65e2d640b")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0953")
 					(unit 1)
@@ -17285,7 +17279,7 @@
 			(uuid "217515dc-723b-49e9-a754-99f8c4c3a2c5")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C24")
 					(unit 1)
@@ -17363,7 +17357,7 @@
 			(uuid "b50ebe95-9029-45d0-815a-5529420b7538")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR032")
 					(unit 1)
@@ -17466,7 +17460,7 @@
 			(uuid "2adc1852-5be8-442b-8939-ed11b5f64a50")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C13")
 					(unit 1)
@@ -17571,7 +17565,7 @@
 			(uuid "56de9e71-6d42-4051-b89c-1738c6fb1d87")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP5")
 					(unit 1)
@@ -17674,7 +17668,7 @@
 			(uuid "9e4bbd51-0c95-43c1-b35b-ac99eb43b90e")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C22")
 					(unit 1)
@@ -17794,7 +17788,7 @@
 			(uuid "2bae88a6-9466-4b02-94a0-dec68d2ec899")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "PS3")
 					(unit 1)
@@ -17872,7 +17866,7 @@
 			(uuid "19081d8a-63aa-4c94-bf02-8e0f65a4874d")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR037")
 					(unit 1)
@@ -17975,7 +17969,7 @@
 			(uuid "c3ccb935-bf7f-4cda-b351-2fb614507363")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "C9")
 					(unit 1)
@@ -18053,7 +18047,7 @@
 			(uuid "387fb46c-b05f-46b5-ace6-c828446c0054")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0914")
 					(unit 1)
@@ -18131,7 +18125,7 @@
 			(uuid "f3b11638-6ae0-426d-bbc6-20aade6ab5d5")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "#PWR0925")
 					(unit 1)
@@ -18236,7 +18230,7 @@
 			(uuid "3279dc18-6f0c-4caf-8429-e23f82f36700")
 		)
 		(instances
-			(project "PowerPCB_NuovoRov_proposta"
+			(project "newrov_power_pcb"
 				(path "/e54810ef-11cd-4779-be21-4b26dd5b78f2"
 					(reference "TP2")
 					(unit 1)

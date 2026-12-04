@@ -258,7 +258,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "P1"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -517,7 +517,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "PowerPCB_NuovoRov_proposta.kicad_pro",
+    "filename": "newrov_power_pcb.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -776,8 +776,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "PowerPCB_NuovoRov_proposta.kicad_sch",
-        "name": "PowerPCB_NuovoRov_proposta",
+        "filename": "newrov_power_pcb.kicad_sch",
+        "name": "newrov_power_pcb",
         "uuid": "e54810ef-11cd-4779-be21-4b26dd5b78f2"
       }
     ],
@@ -787,7 +787,7 @@
   "sheets": [
     [
       "e54810ef-11cd-4779-be21-4b26dd5b78f2",
-      "PowerPCB_NuovoRov_proposta"
+      "newrov_power_pcb"
     ]
   ],
   "text_variables": {},
